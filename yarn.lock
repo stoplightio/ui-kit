@@ -7325,10 +7325,10 @@ create-react-context@0.3.0:
     gud "^1.0.0"
     warning "^4.0.3"
 
-cross-spawn@6.0.7, cross-spawn@7.0.3, cross-spawn@^6.0.5, cross-spawn@^7.0.0, cross-spawn@^7.0.3:
-  version "6.0.7"
-  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-6.0.7.tgz#fdb83fe2bbd2a1f24ba01e9f4287816240af88b2"
-  integrity sha512-n0YXXOyVjb+5jUAYaqdDaw8LuwC1q94FPoeXAtGgcpHi6uo/eq8LJfN22Ssq8FfcALRit3pEKI6WQsWGx5Nj5A==
+cross-spawn@7.0.3, cross-spawn@^6.0.5, cross-spawn@^6.0.8, cross-spawn@^7.0.0, cross-spawn@^7.0.3:
+  version "6.0.10"
+  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-6.0.10.tgz#6e6b54f1a344b0f098b853cd61341266f935b5ec"
+  integrity sha512-mnRI2snHxN8nPvnqtsrVOngbIkcUnyary9aVcA7+tlvMDPRMo0Uo5zqrQl6AvuIdzlbiXGyOTvQ+meGTYaTi4A==
   dependencies:
     nice-try "^1.0.4"
     path-key "^2.0.1"
